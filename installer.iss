@@ -2,10 +2,10 @@
 
 [Setup]
 AppId={{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}
-AppName=Receipt Tracker
+AppName=Lidl Tracker
 AppVersion=1.0.0
-AppPublisher=Receipt Tracker
-AppPublisherURL=https://github.com/user/receipt-tracker
+AppPublisher=Lidl Tracker
+AppPublisherURL=https://github.com/ArtyP/lidl-tracker
 DefaultDirName={localappdata}\ReceiptTracker
 DefaultGroupName=Receipt Tracker
 PrivilegesRequired=lowest
