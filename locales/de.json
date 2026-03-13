@@ -105,6 +105,8 @@
     "no": "Nein",
     "discount_mode": "Rabatte berücksichtigen",
     "discount_hint": "Aktiviert: Preise mit Rabatten. Deaktiviert: Originalpreise für saubere Inflationsanalyse.",
+    "delete_data": "Alle Daten löschen",
+    "delete_confirm": "Alle Kassenzettel werden gelöscht und Sie werden abgemeldet. Sind Sie sicher?",
     "version": "Version {version}"
   },
   "discounts": {

@@ -137,6 +137,15 @@ class SettingsTab(ctk.CTkFrame):
         self.logout_btn.grid(row=row, column=0, sticky="w", padx=20, pady=(10, 5))
         row += 1
 
+        # Delete all data
+        self.delete_btn = ctk.CTkButton(
+            self, text=self.i18n.t("settings.delete_data"),
+            command=self._do_delete_data, width=200,
+            fg_color="#8B0000", hover_color="#A52A2A",
+        )
+        self.delete_btn.grid(row=row, column=0, sticky="w", padx=20, pady=(5, 5))
+        row += 1
+
         # Version
         version_text = self.i18n.t("settings.version").replace("{version}", APP_VERSION)
         self.version_label = ctk.CTkLabel(
@@ -177,6 +186,22 @@ class SettingsTab(ctk.CTkFrame):
             self.i18n.t("settings.logout_confirm"),
         )
         if result:
+            from config import clear_refresh_token
+            clear_refresh_token()
+            self._on_logout()
+
+    def _do_delete_data(self):
+        result = messagebox.askyesno(
+            self.i18n.t("settings.delete_data"),
+            self.i18n.t("settings.delete_confirm"),
+        )
+        if result:
+            import os
+            from config import clear_refresh_token, db_path
+            clear_refresh_token()
+            path = db_path()
+            if os.path.exists(path):
+                os.remove(path)
             self._on_logout()
 
     def _update_texts(self):
@@ -188,6 +213,7 @@ class SettingsTab(ctk.CTkFrame):
         self.sync_btn.configure(text=self.i18n.t("sync.button"))
         self.export_btn.configure(text=self.i18n.t("settings.export_csv"))
         self.logout_btn.configure(text=self.i18n.t("settings.logout"))
+        self.delete_btn.configure(text=self.i18n.t("settings.delete_data"))
         self.version_label.configure(
             text=self.i18n.t("settings.version").replace("{version}", APP_VERSION)
         )

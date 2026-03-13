@@ -105,6 +105,8 @@
     "no": "No",
     "discount_mode": "Account for discounts",
     "discount_hint": "When enabled, prices reflect discounts. When disabled, original prices are used for clean inflation tracking.",
+    "delete_data": "Delete all data",
+    "delete_confirm": "This will delete all receipts and log you out. Are you sure?",
     "version": "Version {version}"
   },
   "discounts": {

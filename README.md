@@ -1,4 +1,4 @@
-# Receipt Tracker
+# Lidl Tracker
 
 Desktop application for Windows that imports your Lidl Plus purchase history and analyzes expenses and price trends.
 
@@ -26,17 +26,17 @@ Download `ReceiptTrackerSetup.exe` from [Releases](../../releases) and run it. N
 Requirements: Python 3.11+, Chrome or Edge browser (for first login only).
 
 ```bash
-git clone https://github.com/ArtyP/lidl-receipt-tracker.git
-cd lidl-receipt-tracker
+git clone https://github.com/ArtyP/lidl-tracker.git
+cd lidl-tracker
 pip install -r requirements.txt
 python main.py
 ```
 
 ## How it works
 
-1. **Log in** with your Lidl Plus phone number and password
+1. **Log in** with your Lidl Plus Email and password
 2. A browser window opens for secure OAuth authentication (first time only)
-3. Enter the SMS verification code when prompted
+3. Enter the SMS verification code if prompted
 4. Click **Sync** to download your receipts
 5. Browse receipts, view spending charts, track price trends
 
@@ -74,6 +74,10 @@ Output: `dist/ReceiptTracker/`
 - Only communicates with Lidl's official API (`accounts.lidl.com`, `www.lidl.de`)
 - Refresh token stored locally in `%APPDATA%\ReceiptTracker\config.json`
 - No analytics, no telemetry, no third-party services
+
+## Built with
+
+This project was built entirely using [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) (Claude Opus 4).
 
 ## License
 
