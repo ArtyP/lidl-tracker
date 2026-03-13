@@ -19,7 +19,7 @@ Desktop application for Windows that imports your Lidl Plus purchase history and
 
 ### Download installer (recommended)
 
-Download `ReceiptTrackerSetup.exe` from [Releases](../../releases) and run it. No admin rights required.
+Download `LidlTrackerSetup.exe` from [Releases](../../releases) and run it. No admin rights required.
 
 ### Run from source
 

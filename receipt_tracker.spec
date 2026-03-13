@@ -27,7 +27,7 @@ a = Analysis(
     excludes=[
         'PyQt5', 'PyQt6', 'PySide2', 'PySide6',
         'wx', 'gtk', 'gi',
-        'tkinter.test', 'unittest',
+        'tkinter.test',
     ],
     noarchive=False,
     optimize=0,

@@ -1,4 +1,4 @@
-; Inno Setup script for Receipt Tracker
+; Inno Setup script for Lidl Tracker
 
 [Setup]
 AppId={{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}
@@ -6,11 +6,11 @@ AppName=Lidl Tracker
 AppVersion=1.0.0
 AppPublisher=Lidl Tracker
 AppPublisherURL=https://github.com/ArtyP/lidl-tracker
-DefaultDirName={localappdata}\ReceiptTracker
-DefaultGroupName=Receipt Tracker
+DefaultDirName={localappdata}\LidlTracker
+DefaultGroupName=Lidl Tracker
 PrivilegesRequired=lowest
 OutputDir=installer_output
-OutputBaseFilename=ReceiptTrackerSetup
+OutputBaseFilename=LidlTrackerSetup
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
@@ -29,9 +29,9 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Source: "dist\ReceiptTracker\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{group}\Receipt Tracker"; Filename: "{app}\ReceiptTracker.exe"
-Name: "{group}\{cm:UninstallProgram,Receipt Tracker}"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\Receipt Tracker"; Filename: "{app}\ReceiptTracker.exe"; Tasks: desktopicon
+Name: "{group}\Lidl Tracker"; Filename: "{app}\ReceiptTracker.exe"
+Name: "{group}\{cm:UninstallProgram,Lidl Tracker}"; Filename: "{uninstallexe}"
+Name: "{autodesktop}\Lidl Tracker"; Filename: "{app}\ReceiptTracker.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\ReceiptTracker.exe"; Description: "{cm:LaunchProgram,Receipt Tracker}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\ReceiptTracker.exe"; Description: "{cm:LaunchProgram,Lidl Tracker}"; Flags: nowait postinstall skipifsilent
