@@ -1,0 +1,115 @@
+{
+  "app": {
+    "title": "Трекер чеков"
+  },
+  "login": {
+    "title": "Вход в Lidl Plus",
+    "hint": "Откроется окно браузера. Войдите в свой аккаунт Lidl Plus. Окно закроется автоматически.",
+    "login_button": "Войти через Lidl Plus",
+    "logging_in": "Ожидание входа...",
+    "waiting_browser": "Завершите вход в окне браузера...",
+    "error_browser": "Для первого входа необходим браузер Chrome или Edge",
+    "error_network": "Ошибка сети. Проверьте подключение к интернету.",
+    "error_unknown": "Ошибка входа: {error}"
+  },
+  "tabs": {
+    "receipts": "Чеки",
+    "products": "Товары",
+    "manage": "Управление",
+    "settings": "Настройки"
+  },
+  "receipts": {
+    "title": "Чеки",
+    "empty": "Чеков пока нет. Синхронизируйте, чтобы загрузить историю покупок.",
+    "items": "товаров",
+    "filter_all": "Все месяцы",
+    "search_placeholder": "Поиск товаров..."
+  },
+  "sync": {
+    "button": "Синхронизация",
+    "syncing": "Синхронизация...",
+    "last_sync": "Последняя синхронизация: {date}",
+    "never": "Ещё не синхронизировано",
+    "done": "Добавлено новых чеков: {count}",
+    "has_data": "{count} чеков, последний: {date}",
+    "up_to_date": "Всё актуально",
+    "error": "Ошибка синхронизации: {error}"
+  },
+  "spending": {
+    "title": "Расходы",
+    "monthly_spend": "Расходы по месяцам",
+    "no_data": "Недостаточно данных. Синхронизируйте больше чеков.",
+    "range_all": "Всё время",
+    "range_5y": "5 лет",
+    "range_2y": "2 года",
+    "range_1y": "1 год",
+    "group_month": "По месяцам",
+    "group_quarter": "По кварталам",
+    "group_year": "По годам",
+    "total_spent": "Итого: {amount}"
+  },
+  "products": {
+    "title": "Товары",
+    "price_trends": "Динамика цен",
+    "inflation": "Изменения цен",
+    "col_item": "Товар",
+    "col_first_price": "Первая цена",
+    "col_last_price": "Последняя цена",
+    "col_change": "Изменение",
+    "col_purchases": "Покупок",
+    "col_total_spent": "Потрачено",
+    "col_last_bought": "Последняя покупка",
+    "no_data": "Недостаточно данных. Синхронизируйте больше чеков.",
+    "search_placeholder": "Поиск товаров...",
+    "click_hint": "Клик — показать/скрыть на графике",
+    "clear_traces": "Очистить все",
+    "sort_most_bought": "Самые частые",
+    "sort_most_spent": "Больше всего потрачено",
+    "sort_max_inflation": "Макс. инфляция",
+    "sort_min_inflation": "Макс. дефляция",
+    "sort_most_expensive": "Самые дорогие",
+    "sort_cheapest": "Самые дешёвые",
+    "sort_alphabetical": "А → Я",
+    "sort_recently_bought": "Недавно купленные",
+    "show_more": "Показать ещё ({remaining})",
+    "range_all": "Всё время",
+    "range_5y": "5 лет",
+    "range_2y": "2 года",
+    "range_1y": "1 год",
+    "group_day": "По дням",
+    "group_week": "По неделям",
+    "group_month": "По месяцам"
+  },
+  "manage": {
+    "search_products": "Поиск товаров...",
+    "dblclick_add": "Двойной клик — добавить в рабочую область",
+    "workspace_hint": "Двойной клик на товар слева, чтобы добавить сюда",
+    "merge_selected": "Объединить выбранные",
+    "split_selected": "Разделить выбранные",
+    "merge_name_prompt": "Название для объединённого товара:",
+    "split_name_prompt": "Название для отделённого товара:",
+    "search_hint": "Введите минимум 3 символа для поиска...",
+    "no_results": "Товары не найдены",
+    "revert_selected": "Отменить изменения",
+    "clear_workspace": "Очистить"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "sync_section": "Синхронизация",
+    "export_csv": "Экспорт в CSV",
+    "export_done": "Экспортировано в {path}",
+    "logout": "Выйти",
+    "logout_confirm": "Вы уверены, что хотите выйти?",
+    "yes": "Да",
+    "no": "Нет",
+    "discount_mode": "Учитывать скидки",
+    "discount_hint": "Вкл: цены с учётом скидок. Выкл: оригинальные цены для чистого анализа инфляции.",
+    "version": "Версия {version}"
+  },
+  "discounts": {
+    "saved": "Сэкономлено: {amount}",
+    "total_saved": "Всего сэкономлено: {amount}",
+    "discount_label": "Скидка"
+  }
+}

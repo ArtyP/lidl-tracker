@@ -1,0 +1,115 @@
+{
+  "app": {
+    "title": "Kassenbon-Tracker"
+  },
+  "login": {
+    "title": "Bei Lidl Plus anmelden",
+    "hint": "Ein Browserfenster wird geöffnet. Melde dich dort mit deinem Lidl Plus Konto an. Das Fenster schließt sich automatisch.",
+    "login_button": "Mit Lidl Plus anmelden",
+    "logging_in": "Warte auf Anmeldung...",
+    "waiting_browser": "Bitte die Anmeldung im Browserfenster abschließen...",
+    "error_browser": "Chrome oder Edge wird für die erste Anmeldung benötigt",
+    "error_network": "Netzwerkfehler. Prüfe deine Internetverbindung.",
+    "error_unknown": "Anmeldung fehlgeschlagen: {error}"
+  },
+  "tabs": {
+    "receipts": "Kassenbons",
+    "products": "Produkte",
+    "manage": "Verwalten",
+    "settings": "Einstellungen"
+  },
+  "receipts": {
+    "title": "Kassenbons",
+    "empty": "Noch keine Kassenbons. Synchronisiere, um deine Einkäufe zu laden.",
+    "items": "Artikel",
+    "filter_all": "Alle Monate",
+    "search_placeholder": "Artikel suchen..."
+  },
+  "sync": {
+    "button": "Synchronisieren",
+    "syncing": "Synchronisierung...",
+    "last_sync": "Letzte Sync: {date}",
+    "never": "Noch nicht synchronisiert",
+    "done": "{count} neue Kassenbons hinzugefügt",
+    "has_data": "{count} Kassenbons, letzter: {date}",
+    "up_to_date": "Bereits aktuell",
+    "error": "Synchronisierung fehlgeschlagen: {error}"
+  },
+  "spending": {
+    "title": "Ausgaben",
+    "monthly_spend": "Monatliche Ausgaben",
+    "no_data": "Nicht genug Daten. Synchronisiere mehr Kassenbons.",
+    "range_all": "Gesamter Zeitraum",
+    "range_5y": "5 Jahre",
+    "range_2y": "2 Jahre",
+    "range_1y": "1 Jahr",
+    "group_month": "Monatlich",
+    "group_quarter": "Quartalsweise",
+    "group_year": "Jährlich",
+    "total_spent": "Gesamt: {amount}"
+  },
+  "products": {
+    "title": "Produkte",
+    "price_trends": "Preisentwicklung",
+    "inflation": "Preisänderungen",
+    "col_item": "Artikel",
+    "col_first_price": "Erster Preis",
+    "col_last_price": "Letzter Preis",
+    "col_change": "Änderung",
+    "col_purchases": "Käufe",
+    "col_total_spent": "Ausgaben",
+    "col_last_bought": "Zuletzt gekauft",
+    "no_data": "Nicht genug Daten. Synchronisiere mehr Kassenbons.",
+    "search_placeholder": "Produkte suchen...",
+    "click_hint": "Klicken zum Ein-/Ausblenden auf dem Diagramm",
+    "clear_traces": "Alle entfernen",
+    "sort_most_bought": "Meistgekauft",
+    "sort_most_spent": "Meiste Ausgaben",
+    "sort_max_inflation": "Max. Inflation",
+    "sort_min_inflation": "Max. Deflation",
+    "sort_most_expensive": "Teuerste",
+    "sort_cheapest": "Günstigste",
+    "sort_alphabetical": "A → Z",
+    "sort_recently_bought": "Zuletzt gekauft",
+    "show_more": "Mehr anzeigen ({remaining})",
+    "range_all": "Gesamter Zeitraum",
+    "range_5y": "5 Jahre",
+    "range_2y": "2 Jahre",
+    "range_1y": "1 Jahr",
+    "group_day": "Täglich",
+    "group_week": "Wöchentlich",
+    "group_month": "Monatlich"
+  },
+  "manage": {
+    "search_products": "Produkte suchen...",
+    "dblclick_add": "Doppelklick zum Hinzuf\u00fcgen",
+    "workspace_hint": "Doppelklick auf Produkte links, um sie hier hinzuzuf\u00fcgen",
+    "merge_selected": "Ausgew\u00e4hlte zusammenf\u00fchren",
+    "split_selected": "Ausgew\u00e4hlte trennen",
+    "merge_name_prompt": "Produktname f\u00fcr zusammengef\u00fchrte Artikel:",
+    "split_name_prompt": "Name f\u00fcr abgetrennte Artikel:",
+    "search_hint": "Mindestens 3 Zeichen eingeben...",
+    "no_results": "Keine Produkte gefunden",
+    "revert_selected": "Zurücksetzen",
+    "clear_workspace": "Alle entfernen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "sync_section": "Synchronisierung",
+    "export_csv": "Als CSV exportieren",
+    "export_done": "Exportiert nach {path}",
+    "logout": "Abmelden",
+    "logout_confirm": "Möchtest du dich wirklich abmelden?",
+    "yes": "Ja",
+    "no": "Nein",
+    "discount_mode": "Rabatte berücksichtigen",
+    "discount_hint": "Aktiviert: Preise mit Rabatten. Deaktiviert: Originalpreise für saubere Inflationsanalyse.",
+    "version": "Version {version}"
+  },
+  "discounts": {
+    "saved": "Gespart: {amount}",
+    "total_saved": "Gesamt gespart: {amount}",
+    "discount_label": "Rabatt"
+  }
+}

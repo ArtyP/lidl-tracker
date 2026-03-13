@@ -1,0 +1,115 @@
+{
+  "app": {
+    "title": "Receipt Tracker"
+  },
+  "login": {
+    "title": "Log in to Lidl Plus",
+    "hint": "A browser window will open. Log in with your Lidl Plus account there. The window will close automatically when done.",
+    "login_button": "Log in with Lidl Plus",
+    "logging_in": "Waiting for login...",
+    "waiting_browser": "Please complete login in the browser window...",
+    "error_browser": "Chrome or Edge browser is required for first login",
+    "error_network": "Network error. Check your internet connection.",
+    "error_unknown": "Login failed: {error}"
+  },
+  "tabs": {
+    "receipts": "Receipts",
+    "products": "Products",
+    "manage": "Manage",
+    "settings": "Settings"
+  },
+  "receipts": {
+    "title": "Receipts",
+    "empty": "No receipts yet. Sync to load your purchase history.",
+    "items": "items",
+    "filter_all": "All months",
+    "search_placeholder": "Search items..."
+  },
+  "sync": {
+    "button": "Sync",
+    "syncing": "Syncing...",
+    "last_sync": "Last sync: {date}",
+    "never": "Never synced",
+    "done": "{count} new receipts added",
+    "has_data": "{count} receipts, last: {date}",
+    "up_to_date": "Already up to date",
+    "error": "Sync failed: {error}"
+  },
+  "spending": {
+    "title": "Spending",
+    "monthly_spend": "Monthly Spending",
+    "no_data": "Not enough data. Sync more receipts.",
+    "range_all": "All time",
+    "range_5y": "5 years",
+    "range_2y": "2 years",
+    "range_1y": "1 year",
+    "group_month": "Monthly",
+    "group_quarter": "Quarterly",
+    "group_year": "Yearly",
+    "total_spent": "Total: {amount}"
+  },
+  "products": {
+    "title": "Products",
+    "price_trends": "Price Trends",
+    "inflation": "Price Changes",
+    "col_item": "Item",
+    "col_first_price": "First Price",
+    "col_last_price": "Last Price",
+    "col_change": "Change",
+    "col_purchases": "Purchases",
+    "col_total_spent": "Total Spent",
+    "col_last_bought": "Last Bought",
+    "no_data": "Not enough data. Sync more receipts.",
+    "search_placeholder": "Search products...",
+    "click_hint": "Click rows to toggle on chart",
+    "clear_traces": "Clear all",
+    "sort_most_bought": "Most bought",
+    "sort_most_spent": "Most spent",
+    "sort_max_inflation": "Max inflation",
+    "sort_min_inflation": "Max deflation",
+    "sort_most_expensive": "Most expensive",
+    "sort_cheapest": "Cheapest",
+    "sort_alphabetical": "A → Z",
+    "sort_recently_bought": "Recently bought",
+    "show_more": "Show more ({remaining})",
+    "range_all": "All time",
+    "range_5y": "5 years",
+    "range_2y": "2 years",
+    "range_1y": "1 year",
+    "group_day": "Daily",
+    "group_week": "Weekly",
+    "group_month": "Monthly"
+  },
+  "manage": {
+    "search_products": "Search products...",
+    "dblclick_add": "Double-click to add to workspace",
+    "workspace_hint": "Double-click products on the left to add them here",
+    "merge_selected": "Merge selected",
+    "split_selected": "Split selected",
+    "merge_name_prompt": "Product name for merged items:",
+    "split_name_prompt": "Name for split-off items:",
+    "search_hint": "Type at least 3 characters to search...",
+    "no_results": "No products found",
+    "revert_selected": "Revert selected",
+    "clear_workspace": "Clear all"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "sync_section": "Synchronization",
+    "export_csv": "Export to CSV",
+    "export_done": "Exported to {path}",
+    "logout": "Log out",
+    "logout_confirm": "Are you sure you want to log out?",
+    "yes": "Yes",
+    "no": "No",
+    "discount_mode": "Account for discounts",
+    "discount_hint": "When enabled, prices reflect discounts. When disabled, original prices are used for clean inflation tracking.",
+    "version": "Version {version}"
+  },
+  "discounts": {
+    "saved": "Saved: {amount}",
+    "total_saved": "Total saved: {amount}",
+    "discount_label": "Discount"
+  }
+}

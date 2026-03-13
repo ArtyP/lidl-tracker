@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec.bak
+installer_output/
+
+# User data (never commit)
+config.json
+receipts.db
+lidl_data.db
+*.db-journal
+*.db-wal
+*.db-shm
+raw_receipts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# OS
+Thumbs.db
+.DS_Store
+*.lnk
+
+# Claude Code
+.claude/
+
+# PyInstaller
+*.manifest
+*.log
